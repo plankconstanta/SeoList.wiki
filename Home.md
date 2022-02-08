@@ -1,8 +1,9 @@
 COMPOSER
-init from repo:  composer install
-rebuild class: composer dump-autoload
+init from repo:  composer install<br/>
+rebuild class: composer dump-autoload<br/><br/><br/>
 
 
 LINKS
 [composer autoload](https://klisl.com/composer_autoload.html)
 [composer PSR0 & PSR4](https://www.phptutorial.net/php-oop/php-composer-autoload/)
+[composer autoload: classmap vs psr-0 vs psr-4](https://medium.com/tech-tajawal/php-composer-the-autoloader-d676a2f103aa)
