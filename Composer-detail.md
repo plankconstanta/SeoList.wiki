@@ -37,3 +37,4 @@ Composer умеет ставить либы из репозитория.
  
 3.0.0-dev = dev branch "3.0.0"
 
+### composer.lock
